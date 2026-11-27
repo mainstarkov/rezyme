@@ -8,3 +8,23 @@
 - Темная тема (дефолтная)
 
 **Demo:** [mainstarkov.github.io/rezyme](https://mainstarkov.github.io/rezyme/)
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/rezyme/).
+
+Откройте http://127.0.0.1:8000.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+## Запуск локально
+
+В папке проекта запустите локальный сервер (нужен Python 3):
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Откройте http://127.0.0.1:8000. Публичная версия доступна на GitHub Pages по ссылке выше.
