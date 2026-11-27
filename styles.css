@@ -122,6 +122,7 @@ nav.scrolled { padding: 16px 48px; }
   letter-spacing: -3px; margin-bottom: 24px;
 }
 .hero h1 em {
+  font-size: clamp(2.45rem, 6vw, 6rem);
   font-style: normal;
   color: var(--accent);
 }
