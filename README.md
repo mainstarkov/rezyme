@@ -1,5 +1,7 @@
 # Резюме / Портфолио
 
+**[Попробовать демо](https://mainstarkov.github.io/rezyme/)**
+
 Сайт-визитка с описанием навыков, проектов и способами связи.
 
 [Открыть демо](https://mainstarkov.github.io/rezyme/)
